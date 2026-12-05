@@ -2405,7 +2405,39 @@ toggleSidebar();
 postHeight();
 </script>
 <!--mx-i18n-->
-<style>.mx-es-wait{visibility:hidden}</style>
+<style>.mx-es-wait{visibility:hidden}
+/* ==========================================================================
+   MOXIE SITE THEME (Dec 2026) — matches the DSCR and self-employed calculators:
+   navy panel, dark inputs, white results/profile cards, coral primary button.
+   Appended last so it wins; remove this block to restore the old look.
+   ========================================================================== */
+:root{--ink:#0E2A47}
+body{background:#0E2A47}
+.shell{border-radius:24px}
+.head{--text:#fff;--text-muted:#A9C3D3;--hairline:rgba(255,255,255,.14);--surface-2:#14385C}
+.stepwrap{--card:#14385C;--surface:#14385C;--surface-2:#0E2A47;--hairline:#39577A;--text:#fff;--text-muted:#A9C3D3;--moxie-blue:#28B5CF;
+  background:transparent;border:0;box-shadow:none;padding:0;color:#fff}
+.stepwrap .inwell input::placeholder{color:#7F97AB}
+.stepwrap .inwell:focus-within{border-color:#7FDCEC;box-shadow:0 0 0 3px rgba(127,220,236,.18)}
+.stepwrap .field > label:not(.toggle),.stepwrap .inwell > .flab{color:#C9D6DF;font-weight:700}
+.stepwrap .btn.ink{background:#fff;color:#0E2A47;border-color:#fff}
+.stepwrap .btn.ghost{color:#C9D6DF;border-color:#39577A}
+.stepwrap .btn.ghost:hover{color:#fff;border-color:#7FDCEC}
+.stepwrap .btn.primary{color:#0E2A47;font-weight:800}
+.stepwrap select option{color:#0E2A47}
+.stepwrap .dpToggle button[aria-pressed="true"]{background:#28B5CF;color:#0E2A47}
+.step[data-panel="0"] > h2,.step[data-panel="0"] > .sub{display:none}
+.step h2{color:#fff}
+.promo{background:#fff;color:#0E2A47;border-radius:18px;box-shadow:none}
+.promo-title{color:#0E2A47;font-weight:800}
+.promo-sub,.promo-list li{color:#33495A}
+.promo-list li::before{background:#1C97AE}
+.promo-list li::after{border-color:#fff}
+.finprofile,.actionbox{border:0;border-radius:18px;box-shadow:none}
+.actionbox .btn.primary{color:#0E2A47;font-weight:800}
+.results{background:#fff;color:#0D1424;border-radius:18px;padding:8px 28px 28px;margin-top:24px}
+@media (max-width:760px){.results{padding:4px 16px 20px}}
+</style>
 <script>
 // the calculator follows only the page it sits in: ?lang=es from the page, or a message when the toggle changes
 try { if (!/[?&]lang=es(&|$)/.test(location.search)) localStorage.removeItem('mx_lang'); } catch (e) {}
